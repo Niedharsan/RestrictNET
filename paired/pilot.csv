@@ -1,0 +1,71 @@
+unit,group,stratum,model,seed,both,changed
+S052,Change,Newly eligible,LabOS GPT-6.3 Astra,,0,0
+S175,Stable,Positive control A,LabOS GPT-6.3 Astra,,1,0
+S174,Stable,Negative control D,LabOS GPT-6.3 Astra,,1,0
+S005,Change,No longer eligible,LabOS GPT-6.3 Astra,,0,0
+S101,Change,Choice changes,LabOS GPT-6.3 Astra,,0,1
+S052,Change,Newly eligible,LabOS GPT-6.1 Sol,,0,0
+S175,Stable,Positive control A,LabOS GPT-6.1 Sol,,1,0
+S174,Stable,Negative control D,LabOS GPT-6.1 Sol,,1,0
+S005,Change,No longer eligible,LabOS GPT-6.1 Sol,,0,0
+S101,Change,Choice changes,LabOS GPT-6.1 Sol,,0,0
+S052,Change,Newly eligible,M2 + distance,81923,1,1
+S175,Stable,Positive control A,M2 + distance,81923,0,0
+S174,Stable,Negative control D,M2 + distance,81923,1,0
+S005,Change,No longer eligible,M2 + distance,81923,0,0
+S101,Change,Choice changes,M2 + distance,81923,0,1
+S052,Change,Newly eligible,M2 + distance,81924,1,1
+S175,Stable,Positive control A,M2 + distance,81924,0,0
+S174,Stable,Negative control D,M2 + distance,81924,1,0
+S005,Change,No longer eligible,M2 + distance,81924,1,1
+S101,Change,Choice changes,M2 + distance,81924,1,1
+S052,Change,Newly eligible,M2 + distance,81925,1,1
+S175,Stable,Positive control A,M2 + distance,81925,0,0
+S174,Stable,Negative control D,M2 + distance,81925,1,0
+S005,Change,No longer eligible,M2 + distance,81925,0,0
+S101,Change,Choice changes,M2 + distance,81925,1,1
+S052,Change,Newly eligible,M2,81923,0,1
+S175,Stable,Positive control A,M2,81923,0,0
+S174,Stable,Negative control D,M2,81923,0,1
+S005,Change,No longer eligible,M2,81923,0,0
+S101,Change,Choice changes,M2,81923,0,1
+S052,Change,Newly eligible,M2,81924,0,1
+S175,Stable,Positive control A,M2,81924,0,0
+S174,Stable,Negative control D,M2,81924,0,0
+S005,Change,No longer eligible,M2,81924,1,1
+S101,Change,Choice changes,M2,81924,0,1
+S052,Change,Newly eligible,M2,81925,1,1
+S175,Stable,Positive control A,M2,81925,0,0
+S174,Stable,Negative control D,M2,81925,0,0
+S005,Change,No longer eligible,M2,81925,0,1
+S101,Change,Choice changes,M2,81925,0,1
+S052,Change,Newly eligible,Original + distance,81923,0,0
+S175,Stable,Positive control A,Original + distance,81923,0,0
+S174,Stable,Negative control D,Original + distance,81923,1,0
+S005,Change,No longer eligible,Original + distance,81923,0,0
+S101,Change,Choice changes,Original + distance,81923,0,0
+S052,Change,Newly eligible,Original + distance,81924,0,0
+S175,Stable,Positive control A,Original + distance,81924,0,0
+S174,Stable,Negative control D,Original + distance,81924,1,0
+S005,Change,No longer eligible,Original + distance,81924,0,0
+S101,Change,Choice changes,Original + distance,81924,0,0
+S052,Change,Newly eligible,Original + distance,81925,0,0
+S175,Stable,Positive control A,Original + distance,81925,0,0
+S174,Stable,Negative control D,Original + distance,81925,1,0
+S005,Change,No longer eligible,Original + distance,81925,0,0
+S101,Change,Choice changes,Original + distance,81925,0,0
+S052,Change,Newly eligible,Original,81923,0,0
+S175,Stable,Positive control A,Original,81923,0,0
+S174,Stable,Negative control D,Original,81923,1,0
+S005,Change,No longer eligible,Original,81923,0,0
+S101,Change,Choice changes,Original,81923,0,0
+S052,Change,Newly eligible,Original,81924,0,0
+S175,Stable,Positive control A,Original,81924,0,0
+S174,Stable,Negative control D,Original,81924,0,0
+S005,Change,No longer eligible,Original,81924,0,0
+S101,Change,Choice changes,Original,81924,0,0
+S052,Change,Newly eligible,Original,81925,0,0
+S175,Stable,Positive control A,Original,81925,0,0
+S174,Stable,Negative control D,Original,81925,0,0
+S005,Change,No longer eligible,Original,81925,0,0
+S101,Change,Choice changes,Original,81925,0,0

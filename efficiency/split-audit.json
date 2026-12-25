@@ -1,0 +1,13 @@
+{
+  "train_loci": 42664,
+  "test_loci": 8817,
+  "train_groups": 109,
+  "test_groups": 27,
+  "locus_overlap": 0,
+  "modeled_context_overlap": 0,
+  "purged_test_overlap": 190,
+  "purged_validation_overlap": 137,
+  "genomic_window_overlap": 0,
+  "excluded_run": "SRR652193",
+  "checkpoint_sha256": "729bd747f96858308e392b61050661a26768e0ba8b7218ddbcaeecd083a0993a"
+}

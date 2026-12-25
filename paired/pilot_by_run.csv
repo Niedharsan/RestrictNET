@@ -1,0 +1,29 @@
+model,seed,group,sum,size
+LabOS GPT-6.1 Sol,,Change,0,3
+LabOS GPT-6.1 Sol,,Stable,2,2
+LabOS GPT-6.3 Astra,,Change,0,3
+LabOS GPT-6.3 Astra,,Stable,2,2
+M2,81923,Change,0,3
+M2,81923,Stable,0,2
+M2,81924,Change,1,3
+M2,81924,Stable,0,2
+M2,81925,Change,1,3
+M2,81925,Stable,0,2
+M2 + distance,81923,Change,1,3
+M2 + distance,81923,Stable,1,2
+M2 + distance,81924,Change,3,3
+M2 + distance,81924,Stable,1,2
+M2 + distance,81925,Change,2,3
+M2 + distance,81925,Stable,1,2
+Original,81923,Change,0,3
+Original,81923,Stable,1,2
+Original,81924,Change,0,3
+Original,81924,Stable,0,2
+Original,81925,Change,0,3
+Original,81925,Stable,0,2
+Original + distance,81923,Change,0,3
+Original + distance,81923,Stable,1,2
+Original + distance,81924,Change,0,3
+Original + distance,81924,Stable,1,2
+Original + distance,81925,Change,0,3
+Original + distance,81925,Stable,1,2
