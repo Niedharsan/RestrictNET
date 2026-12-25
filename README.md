@@ -40,10 +40,10 @@ The endpoint is a log ratio of sequencing coverage, a proxy for relative cleavag
 | Model | Limiting comparison RMSE |
 |---|---:|
 | Calibrated fixed recognition rule | 0.67598 |
-| Frozen N1 convolutional features with fitted head | 0.13057 |
-| Random convolutional features, three initialisations | 0.12340–0.12927 |
-| Pairwise nucleotide model (all flank pairs) | 0.11999 |
+| RestrictNET (N1 with a fitted prediction head) | 0.13057 |
 
-The N1 result is 80.68% below the fixed rule on this metric. The richer controls achieved slightly lower errors. The experiment does not demonstrate an advantage from pretraining or generalisation to other enzymes. The selected scoring model in the original metrics is recorded separately from N1.
+RestrictNET reduced prediction error by 80.68% compared with the fixed rule. Two other approaches achieved slightly lower errors on the same 27 contexts. One used random neural network features with a trained prediction head. The other used a statistical model that learned how pairs of nucleotides affected the outcome. These results do not establish an advantage from pretraining or generalisation to other enzymes.
+
+[Full results for all comparisons](efficiency/metrics.json) include the individual scores and the model selected on validation data.
 
 The split audit records 109 training groups and 27 test groups after overlap removal. The prediction file replaces sequence labels with stable anonymous IDs and omits raw counts. It supports recalculation of RMSE and mean absolute error. Read likelihoods and confidence intervals are archived estimates.
