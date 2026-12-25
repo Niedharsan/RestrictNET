@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    41,
+    43,
+    47,
+    53,
+    59
+  ],
+  "steps": 500,
+  "batch": 192,
+  "lr": 0.006,
+  "primary_split": "both",
+  "primary_metric": "five-class accuracy",
+  "class_weight": "inverse square root of fit counts",
+  "code_count": 191
+}

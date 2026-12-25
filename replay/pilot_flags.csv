@@ -1,0 +1,71 @@
+unit,model,seed,first,second
+S052,LabOS GPT-6.3 Astra,,1,0
+S175,LabOS GPT-6.3 Astra,,1,1
+S174,LabOS GPT-6.3 Astra,,1,1
+S005,LabOS GPT-6.3 Astra,,1,0
+S101,LabOS GPT-6.3 Astra,,1,0
+S052,LabOS GPT-6.1 Sol,,1,0
+S175,LabOS GPT-6.1 Sol,,1,1
+S174,LabOS GPT-6.1 Sol,,1,1
+S005,LabOS GPT-6.1 Sol,,1,0
+S101,LabOS GPT-6.1 Sol,,1,0
+S052,M2 + distance,81923,1,1
+S175,M2 + distance,81923,0,0
+S174,M2 + distance,81923,1,1
+S005,M2 + distance,81923,0,1
+S101,M2 + distance,81923,0,1
+S052,M2 + distance,81924,1,1
+S175,M2 + distance,81924,0,0
+S174,M2 + distance,81924,1,1
+S005,M2 + distance,81924,1,1
+S101,M2 + distance,81924,1,1
+S052,M2 + distance,81925,1,1
+S175,M2 + distance,81925,0,0
+S174,M2 + distance,81925,1,1
+S005,M2 + distance,81925,0,1
+S101,M2 + distance,81925,1,1
+S052,M2,81923,0,1
+S175,M2,81923,0,0
+S174,M2,81923,1,0
+S005,M2,81923,0,1
+S101,M2,81923,0,1
+S052,M2,81924,0,0
+S175,M2,81924,0,0
+S174,M2,81924,0,0
+S005,M2,81924,1,1
+S101,M2,81924,0,1
+S052,M2,81925,1,1
+S175,M2,81925,0,0
+S174,M2,81925,0,0
+S005,M2,81925,0,1
+S101,M2,81925,0,1
+S052,Original + distance,81923,1,0
+S175,Original + distance,81923,0,0
+S174,Original + distance,81923,1,1
+S005,Original + distance,81923,0,1
+S101,Original + distance,81923,0,0
+S052,Original + distance,81924,1,0
+S175,Original + distance,81924,0,0
+S174,Original + distance,81924,1,1
+S005,Original + distance,81924,1,0
+S101,Original + distance,81924,1,0
+S052,Original + distance,81925,1,0
+S175,Original + distance,81925,0,0
+S174,Original + distance,81925,1,1
+S005,Original + distance,81925,0,1
+S101,Original + distance,81925,1,0
+S052,Original,81923,0,0
+S175,Original,81923,0,0
+S174,Original,81923,1,1
+S005,Original,81923,0,1
+S101,Original,81923,0,0
+S052,Original,81924,0,0
+S175,Original,81924,0,0
+S174,Original,81924,0,0
+S005,Original,81924,1,0
+S101,Original,81924,0,0
+S052,Original,81925,1,0
+S175,Original,81925,0,0
+S174,Original,81925,0,0
+S005,Original,81925,0,0
+S101,Original,81925,0,0

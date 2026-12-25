@@ -6,16 +6,18 @@ Research code and archived evaluation outputs for the two preliminary LabOS comp
 
 Run `python verify.py` from this directory with Python 3.12. This standard-library check recomputes paired totals and all 30 held-out RMSE and mean absolute error comparisons. It uses saved model outputs, with no external services or model inference.
 
-For the original paired analysis and numerical checks, use an isolated Python environment.
+## Refit the prediction heads
+
+Use a fresh Python 3.12 environment. The [reproduction guide](replay/README.md) describes the training inputs, split sizes, seeds, checks and limitations.
 
 ```sh
 python -m pip install -r requirements.txt
-python check_layers.py
-(cd paired && python analyse.py)
-python verify.py
+python -B reproduce.py
 ```
 
-The analysis rewrites the three summary CSVs. The numerical tests use synthetic tensors. The archive includes the M2 layers, N1 convolutional backbone and binomial regression routines. Trained checkpoints, original sequences, host lookup, data preparation and the end-to-end inference pipeline are outside this review package. The provided results can be checked without retraining. The original study files are identified by their hashes in `sources.sha256`.
+This fits the M2 classifier head and the N1 regression head from frozen numeric features. It also recomputes paired success from both individual correctness flags. The 3/3 pilot result is an audit of recorded system decisions. The classifier fit is a separate test. Upstream encoders, complete system checkpoints, raw sequences and the end-to-end inference pipeline are outside this archive.
+
+Optional checks are `python check_layers.py` for synthetic tensors and `(cd paired && python analyse.py)` to regenerate the three summary CSVs. The latter rewrites the summaries, so run the integrity checks first.
 
 ## A. Host-dependent selection
 
